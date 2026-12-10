@@ -536,3 +536,8 @@ button.btn-wa{font-family:inherit;border:0;cursor:pointer}
 .ink8 .src{font-size:13px;color:#64748B;margin-top:16px}
 @media(max-width:900px){.ink-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.ink-grid{grid-template-columns:1fr}}
+
+/* v21: mural de Venus + 4 vídeos */
+.own-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1180px}
+.own-star .frame{box-shadow:0 0 0 3px #00C8FF}
+@media(max-width:1000px){.own-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
